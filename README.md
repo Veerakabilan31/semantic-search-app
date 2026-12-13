@@ -1,6 +1,6 @@
 # Semantic Search (Live App)
 
-**[Try the live app](your-app-link-here)**
+**[Try the live app](https://veera-semantic-search.streamlit.app/)**
 
 Search a set of documents by meaning instead of matching words. Paste your own documents (one per line) and ask questions.
 
